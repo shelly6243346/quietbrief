@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QuietBrief — Private meeting notes without the awkward bot</title>
+  <meta name="description" content="QuietBrief is a private, bot-free, local-first meeting notepad. Jot rough bullets during the call, enhance them into a structured brief and client recap, and keep every promise on this device." />
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="./index.html" aria-label="QuietBrief home">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="2" y="2" width="28" height="28" rx="8" fill="#14181F"/>
+          <path d="M9 10.5h14v2.1H9zm0 5.2h10.5v2.1H9zm0 5.2h8v2.1H9z" fill="#FAF9F6"/>
+          <circle cx="23.2" cy="22.4" r="3.1" fill="#10B981"/>
+        </svg>
+        <span class="brand-name">QuietBrief</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" id="nav-toggle">
+        <span class="sr-only">Menu</span>
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#how-it-works">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <div class="nav-actions">
+          <a class="btn btn-ghost" href="./app/index.html">Open App</a>
+          <a class="btn btn-primary" href="#waitlist">Join Waitlist</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">Local-first meeting notepad</p>
+        <h1>Private meeting notes without the awkward bot.</h1>
+        <p class="lede">QuietBrief stays on your laptop while you take the call. Jot rough bullets, turn them into a structured brief and a client recap, and recall every promise across meetings — with nothing joining the room and nothing leaving this browser.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary btn-lg" href="./app/index.html">Try the Live App</a>
+          <a class="btn btn-secondary btn-lg" href="#waitlist">Join Early Access</a>
+        </div>
+        <ul class="hero-points">
+          <li>No meeting bot</li>
+          <li>No account required</li>
+          <li>Works offline after load</li>
+        </ul>
+      </div>
+
+      <aside class="preview-card" aria-label="Interactive product preview">
+        <div class="preview-toolbar">
+          <span class="pill pill-privacy">100% Local · Zero Bot Joins</span>
+          <button class="btn btn-indigo btn-sm" type="button" id="preview-enhance">Enhance preview</button>
+        </div>
+        <div class="preview-grid" id="preview-grid">
+          <div class="preview-pane">
+            <p class="pane-label">Rough scratchpad</p>
+            <ul class="scratch-list" id="scratch-list">
+              <li>meridian — hipaa vendor review still open</li>
+              <li>priya wants written data-flow by fri</li>
+              <li>daniel: sso before pilot, not after</li>
+              <li>we promised a redlined msa last call??</li>
+              <li>risk: legal slow, jan 12 kickoff slips</li>
+            </ul>
+          </div>
+          <div class="preview-pane preview-pane-brief" id="preview-brief">
+            <p class="pane-label">Structured brief</p>
+            <div class="brief-block">
+              <h3>Executive summary</h3>
+              <p>Meridian Health needs a written data-flow and SSO before the January pilot. The redlined MSA from the last call is still outstanding.</p>
+            </div>
+            <div class="brief-block">
+              <h3>Action items</h3>
+              <ul>
+                <li>Send data-flow diagram — Priya, Friday</li>
+                <li>Confirm SSO timeline — Daniel</li>
+                <li>Circulate redlined MSA — You</li>
+              </ul>
+            </div>
+            <p class="cite">Cited from 14:22 · “legal is the long pole”</p>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section wrap" id="problem">
+      <div class="section-head">
+        <p class="eyebrow">The problem</p>
+        <h2>Sensitive calls go quiet when a recorder joins. Notes vanish after you hang up.</h2>
+      </div>
+      <div class="problem-grid">
+        <article class="card">
+          <h3>A visible bot changes the conversation</h3>
+          <p>On advisory, recruiting, healthcare, and deal calls, a participant named “Notetaker” is not a neutral observer. Clients hedge, counsel asks who else is listening, and the meeting you were hired to run becomes a conversation about the tool.</p>
+        </article>
+        <article class="card">
+          <h3>Raw notes do not survive the next meeting</h3>
+          <p>Scratch bullets live in a personal doc, a chat draft, or the margin of a notebook. By the follow-up, the promised MSA, the hiring scorecard, and the open risk are scattered — and the client remembers the commitment better than you do.</p>
+        </article>
+        <article class="card">
+          <h3>Cloud notetakers ask for trust you may not have</h3>
+          <p>Uploading a board discussion or a candidate interview to a third-party transcript store is a policy decision, not a convenience setting. Many teams simply cannot do it, so they go back to typing and hoping.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="how-it-works">
+      <div class="section-head">
+        <p class="eyebrow">How it works</p>
+        <h2>Three steps, all on this device.</h2>
+      </div>
+      <ol class="steps">
+        <li class="card step">
+          <span class="step-num">1</span>
+          <h3>Jot rough bullets</h3>
+          <p>Open a meeting, pick a client and template, and type the fragments you actually capture while listening. Paste or stream a timestamped transcript if you have one. Optional mic dictation stays in the browser.</p>
+        </li>
+        <li class="card step">
+          <span class="step-num">2</span>
+          <h3>Enhance into a structured brief and client recap</h3>
+          <p>Enhance Notes reads your scratchpad, transcript, and template on this device. You get an executive summary, decisions, action items, risks, and a follow-up email you can copy or download as Markdown.</p>
+        </li>
+        <li class="card step">
+          <span class="step-num">3</span>
+          <h3>Recall every promise across meetings, locally</h3>
+          <p>Ask Memory searches notes, transcripts, decisions, and action items across the client history stored in this browser. Citations open the exact meeting so you can check the source before you reply.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section wrap" id="features">
+      <div class="section-head">
+        <p class="eyebrow">Features</p>
+        <h2>The live app already does the work of a client week.</h2>
+        <p class="section-sub">These are the six surfaces in the demo workspace, not a future roadmap.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card feature">
+          <h3>Meeting workspace with templates</h3>
+          <p>Title, client, date, attendees, and a template for Discovery Call, Client Check-In, Advisory Session, Candidate Interview, or 1-on-1. Simulate Live Call streams timestamped lines while you type.</p>
+        </article>
+        <article class="card feature">
+          <h3>Rough notes beside the transcript</h3>
+          <p>Keep a messy scratchpad on the left and an editable, pasteable transcript on the right. Optional Web Speech dictation fills in when the browser supports it, and stays quiet when it does not.</p>
+        </article>
+        <article class="card feature">
+          <h3>Enhance Notes, on device</h3>
+          <p>A client-side synthesis engine reads your bullets, transcript, and template to produce the summary, decisions, interactive action items with owner and due date, risks, open questions, and timestamp citations.</p>
+        </article>
+        <article class="card feature">
+          <h3>Client recap email</h3>
+          <p>Draft a follow-up from the brief in Warm, Concise, or Executive tone. Copy the email in one click, or export a Markdown file for your own records.</p>
+        </article>
+        <article class="card feature">
+          <h3>Action items across every client</h3>
+          <p>A unified tracker lists open and done items from all meetings. Filter by status or client, tick items inline, and jump back to the meeting that created the promise.</p>
+        </article>
+        <article class="card feature">
+          <h3>Ask Memory and local storage controls</h3>
+          <p>Search and ask across the notebook, with source citations. Privacy &amp; Storage shows exact localStorage usage, JSON backup and import, and a one-click wipe. Sample data is clearly marked.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="privacy">
+      <div class="privacy-panel">
+        <div>
+          <p class="eyebrow">Privacy</p>
+          <h2>The notebook never needs a server to remember a meeting.</h2>
+          <p>QuietBrief is a set of static files. The live app writes meetings, briefs, recaps, and waitlist entries to <code>localStorage</code> in this browser. There is no account, no API key, and no meeting bot. Clearing site data, or using Clear All Data in the app, removes the notebook from this device.</p>
+        </div>
+        <ul class="privacy-list">
+          <li><strong>Zero bot joins.</strong> Nothing is invited to Zoom, Meet, or Teams.</li>
+          <li><strong>Zero backend.</strong> Hosting is optional. Opening <code>index.html</code> locally is enough.</li>
+          <li><strong>You hold the export.</strong> Download JSON before you switch browsers or machines.</li>
+          <li><strong>Sample meetings stay labeled.</strong> The demo workspace is sample client data until you replace it.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section wrap" id="pricing">
+      <div class="section-head">
+        <p class="eyebrow">Pricing</p>
+        <h2>Simple tiers for a notebook that stays with you.</h2>
+        <p class="disclaimer">Prices below are illustrative and hypothetical for this demo. No payment is collected, and no checkout is connected.</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="card price-card">
+          <h3>Personal</h3>
+          <p class="price"><span>$0</span> / forever</p>
+          <p>For one person keeping a private notebook of client and internal calls.</p>
+          <ul>
+            <li>Unlimited local meetings</li>
+            <li>Enhance Notes and recap email</li>
+            <li>Ask Memory on this browser</li>
+            <li>JSON export</li>
+          </ul>
+          <a class="btn btn-secondary" href="./app/index.html">Open the free app</a>
+        </article>
+        <article class="card price-card featured">
+          <p class="price-flag">Illustrative</p>
+          <h3>Pro</h3>
+          <p class="price"><span>$19</span> / month</p>
+          <p>For consultants and advisors who live in follow-ups and client history.</p>
+          <ul>
+            <li>Everything in Personal</li>
+            <li>Client filters and templates</li>
+            <li>Cross-meeting action tracker</li>
+            <li>Priority early-access notes</li>
+          </ul>
+          <a class="btn btn-primary" href="#waitlist">Join Early Access</a>
+        </article>
+        <article class="card price-card">
+          <h3>Team</h3>
+          <p class="price"><span>$39</span> / seat / month</p>
+          <p>For small firms that want a shared practice without putting a bot on the call.</p>
+          <ul>
+            <li>Everything in Pro</li>
+            <li>Seat-based workspace concept</li>
+            <li>Shared client roster concept</li>
+            <li>Admin export concept</li>
+          </ul>
+          <a class="btn btn-secondary" href="#waitlist">Talk to us later</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="waitlist">
+      <div class="waitlist-panel">
+        <div>
+          <p class="eyebrow">Early access</p>
+          <h2>Join the waitlist</h2>
+          <p>Tell us who you are. This form does not send email or reach a server. Entries are saved locally in this browser so you can see the confirmation flow.</p>
+        </div>
+        <form class="waitlist-form card" id="waitlist-form" novalidate>
+          <label>
+            Name
+            <input type="text" name="name" autocomplete="name" required maxlength="80" />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" autocomplete="email" required maxlength="120" />
+          </label>
+          <label>
+            Role
+            <select name="role" required>
+              <option value="">Select a role</option>
+              <option>Consultant</option>
+              <option>Advisor</option>
+              <option>Agency lead</option>
+              <option>Recruiter</option>
+              <option>Founder</option>
+              <option>Client-facing lead</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <button class="btn btn-primary" type="submit">Save my spot locally</button>
+          <p class="form-note">Saved only in this browser’s localStorage. Nothing is transmitted.</p>
+          <p class="form-success" id="waitlist-success" hidden></p>
+          <p class="form-error" id="waitlist-error" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section wrap" id="faq">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>Practical questions before you open the app.</h2>
+      </div>
+      <div class="faq-list" id="faq-list">
+        <details class="faq-item">
+          <summary>Does QuietBrief send a bot into my meetings?</summary>
+          <p>No. QuietBrief never joins Zoom, Meet, Teams, or a phone bridge. You type notes yourself, paste a transcript if you already have one, or use Simulate Live Call in the demo. Optional microphone dictation uses the browser’s Web Speech API when available.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Where are my notes stored?</summary>
+          <p>In this browser’s localStorage, on this device. The Privacy &amp; Storage view shows the exact usage. If you clear site data, switch browsers, or use a private window, the notebook will not follow you unless you exported a JSON backup.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do I need an account or an API key?</summary>
+          <p>No. The site is static HTML, CSS, and JavaScript. Enhance Notes runs a client-side synthesis engine in the page. There is no sign-in and no key to paste.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I use this on sensitive client calls?</summary>
+          <p>The product is built for that situation: no extra participant, no upload. You still need your own judgment and your client’s policies. QuietBrief does not record audio to a server, and it does not claim to be a certified compliance system.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How does Enhance Notes work without a server?</summary>
+          <p>The engine reads the rough notes, the timestamped transcript, and the selected template. It extracts decisions, owners, due dates, risks, and questions, then writes a brief and a recap draft. It is deterministic local synthesis, not a hosted model call.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do I back up or delete everything?</summary>
+          <p>In the app, use Export JSON to download a backup and Import JSON to restore it. Reset Sample Data reloads the demo meetings. Clear All Data, or the wipe control in Privacy &amp; Storage, removes the local notebook from this browser.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="brand">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="2" y="2" width="28" height="28" rx="8" fill="#14181F"/>
+          <path d="M9 10.5h14v2.1H9zm0 5.2h10.5v2.1H9zm0 5.2h8v2.1H9z" fill="#FAF9F6"/>
+          <circle cx="23.2" cy="22.4" r="3.1" fill="#10B981"/>
+        </svg>
+        <span class="brand-name">QuietBrief</span>
+      </div>
+      <p class="footer-copy">Private meeting notes that stay in the browser.</p>
+      <div class="footer-links">
+        <button type="button" class="linkish" data-modal="privacy-modal">Privacy Policy</button>
+        <button type="button" class="linkish" data-modal="terms-modal">Terms of Service</button>
+        <a href="https://github.com/shelly6243346/quietbrief" rel="noopener noreferrer">GitHub repository</a>
+        <a href="./app/index.html">Open App</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="privacy-modal" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+      <h2 id="privacy-title">Privacy Policy</h2>
+      <p>This placeholder policy describes the QuietBrief demo as shipped in this repository.</p>
+      <ul>
+        <li>QuietBrief does not operate a backend for notes, waitlist entries, or analytics.</li>
+        <li>Meeting content and waitlist submissions are stored in localStorage on your device.</li>
+        <li>The demo may load only the static files required to render the page. The live app is designed to make zero network calls after those files are loaded.</li>
+        <li>You can export or delete local data from the app at any time.</li>
+        <li>This demo is not a substitute for a formal privacy review if you later connect accounts, sync, or model providers.</li>
+      </ul>
+      <button type="button" class="btn btn-primary" data-close-modal>Close</button>
+    </div>
+  </div>
+
+  <div class="modal" id="terms-modal" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="terms-title">
+      <h2 id="terms-title">Terms of Service</h2>
+      <p>These placeholder terms apply to the QuietBrief demo.</p>
+      <ul>
+        <li>The software is provided as a local-first demonstration, without warranty.</li>
+        <li>Sample meetings are fictional. Do not treat them as real client records.</li>
+        <li>Pricing on this site is illustrative. No payment is collected.</li>
+        <li>You are responsible for the notes you keep and for any client confidentiality duties that apply to your work.</li>
+        <li>Do not rely on the demo synthesis engine as legal, medical, or hiring advice.</li>
+      </ul>
+      <button type="button" class="btn btn-primary" data-close-modal>Close</button>
+    </div>
+  </div>
+
+  <script src="./landing.js"></script>
+</body>
+</html>
